@@ -1,0 +1,124 @@
+
+body {
+    background-color: #F5F1E8;
+    font-family: Arial;
+    color: #304D3C;
+    margin: 0;
+}
+
+header {
+    background-color: #A8B5A2;
+    text-align: center;
+    padding: 35px;
+}
+
+nav {
+    background-color: #304D3C;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+section {
+    padding: 25px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+#about {
+    background-color: #E2E8D8;
+}
+
+#skills {
+    background-color: #A8B5A2;
+}
+.cards {
+    display: flex;
+    gap: 15px;
+}
+
+.skills {
+    background-color: #E2E8D8;
+    padding: 15px;
+    border-radius: 10px;
+    flex: 1;
+}
+
+.interests {
+    background-color: #EAE2D3;
+    padding: 15px;
+    border-radius: 10px;
+    flex: 1;
+}
+
+#projects {
+    background-color: #EAE2D3;
+}
+
+#projects img {
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+#projects a {
+    color: #304D3C;
+}
+
+#contact {
+    background-color: #D1DBCB;
+    text-align: center;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input, textarea {
+    width: 400px;
+    padding: 10px;
+    border: 1px solid #A8B5A2;
+    border-radius: 5px;
+    font-family: Arial;
+    max-width: 90%;
+}
+
+button {
+    display: block;
+    margin: 15px auto;
+    background-color: #304D3C;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+}
+
+footer {
+    background-color: #304D3C;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: block;
+    }
+
+    section {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+}
+
